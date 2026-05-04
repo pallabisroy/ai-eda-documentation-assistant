@@ -122,9 +122,9 @@ ai-eda-documentation-assistant/
 |-- model_comparison_report.md
 |-- code_documenter.py
 |-- test_free_apis_final.py
-`-- data/
-    `-- verilog_samples/
+-- data/
+    -- verilog_samples/
         |-- counter.v
         |-- fifo.v
-        `-- mux.v
-```Note: .env (API keys) and venv/ (Python environment) are gitignored for security.
+        -- mux.v
+Note: .env (API keys) and venv/ (Python environment) are gitignored for security.
