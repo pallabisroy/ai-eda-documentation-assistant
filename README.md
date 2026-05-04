@@ -1,3 +1,10 @@
+nano README.md
+# (Fix the Repository Structure section as shown above)
+# Save: Ctrl+X, Y, Enter
+
+git add README.md
+git commit -m "Fix: Repository structure display formatting"
+git push
 # AI-Powered EDA Documentation Assistant
 
 **Project Type:** Independent Market Validation & Product Evaluation  
@@ -125,7 +132,21 @@ ai-eda-documentation-assistant/
 ├── counter.v                 # Simple 8-bit counter
 ├── fifo.v                    # Parameterized FIFO (complex)
 └── mux.v                     # 4:1 multiplexer (medium)
-Note: .env (API keys) and venv/ (Python environment) are gitignored for security.
+## Repository Structure
+
+```
+ai-eda-documentation-assistant/
+|-- .gitignore
+|-- README.md
+|-- model_comparison_report.md
+|-- code_documenter.py
+|-- test_free_apis_final.py
+`-- data/
+    `-- verilog_samples/
+        |-- counter.v
+        |-- fifo.v
+        `-- mux.v
+```Note: .env (API keys) and venv/ (Python environment) are gitignored for security.
 
 
 
