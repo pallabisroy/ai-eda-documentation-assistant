@@ -114,3 +114,19 @@ Independent project demonstrating AI product evaluation, market analysis, and te
 **Disclaimer:** Independent project, not affiliated with any employer.
 
 ## Repository Structure
+ai-eda-documentation-assistant/
+├── .gitignore                         # Protects API keys & environment
+├── README.md                          # This file - project overview
+├── model_comparison_report.md         # Detailed evaluation analysis
+├── code_documenter.py                 # Core MVP implementation
+├── test_free_apis_final.py           # Model validation & testing
+└── data/
+└── verilog_samples/              # Test dataset
+├── counter.v                 # Simple 8-bit counter
+├── fifo.v                    # Parameterized FIFO (complex)
+└── mux.v                     # 4:1 multiplexer (medium)
+Note: .env (API keys) and venv/ (Python environment) are gitignored for security.
+
+
+
+
